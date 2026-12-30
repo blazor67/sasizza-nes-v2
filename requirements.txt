@@ -1,0 +1,5 @@
+numpy==1.26.3
+Pillow==10.2.0
+
+# Verifica dei tempi della CPU con timing.py
+py65==1.2.0

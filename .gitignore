@@ -1,0 +1,57 @@
+# File di lavoro, toolchain e dipendenze locali
+.work/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ROM, file intermedi e strumenti di emulazione
+*.nes
+*.o
+*.lst
+*.lbl
+*.map
+*.dbg
+*.bin
+*.dll
+*.so
+*.dylib
+*.sav
+*.srm
+*.state*
+build/
+dist/
+
+# Video, registrazioni e anteprime generate
+*.mp4
+*.mov
+*.webm
+*.wav
+*.rgb
+A-Sasizza-v2*.png
+frame[0-9]*.png
+
+# Impostazioni del PC, editor e credenziali locali
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+.vs/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
